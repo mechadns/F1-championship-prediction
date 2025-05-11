@@ -1,0 +1,6 @@
+pandas
+numpy
+matplotlib
+seaborn
+jupyter
+git+https://github.com/jolpica/jolpica-f1.git
